@@ -1,16 +1,22 @@
 ## Overview ##
-This a simple java based game replicating a game of bluff, sometimes reffered to as bull shit. It's currently built for single player gameplay, between the user and the bot. A typical game session takes turns prompting the player or bot to either bluff or play a turthfull card. Afterwards allowing the other player or to call the card and be rewreded or punished.
 
-## Instilation ##
+This is a simple Java-based card game replicating Bluff (also known as Bullshit or Cheat). It is currently built for single-player gameplay between a human user and a computer bot. During a typical game session, players take turns either bluffing or playing a truthful card, after which the opponent can call the play and be rewarded or penalized based on whether the claim was true.
 
-- Requires: JDK (javac, java).
-- Install the required dependencies.
-- Compile the files, (javac *.java ).
-- run the files, (java Main). 
+## Installation ##
 
-## usage and examples ##
+• Prerequisites: Java Development Kit (JDK) with javac and java available in your terminal.
+• Dependencies: Install any required project dependencies (if applicable).
+• Compile the source files:
 
-Run:
+javac *.java
+
+• Run the application:
+
+java Main
+
+## Usage & Examples #
+
+To compile and start a game from your terminal, run:
 
 javac *.java
 java Main
